@@ -1,0 +1,4 @@
+Playbook de Soporte IT
+Departamento: TECH
+Temas: acceso a cuentas, reseteo de MFA, solucion de problemas de VPN, incidencias de laptop y permisos SaaS.
+Escalamiento: incidentes de seguridad o sospecha de compromiso se derivan a SecOps de inmediato.

@@ -1,0 +1,62 @@
+[
+	{
+		"query": "Necesito una copia de la factura de marzo y saber si ya fue pagada.",
+		"category": "finance"
+	},
+	{
+		"query": "Como solicito un reembolso por gastos de viaje?",
+		"category": "finance"
+	},
+	{
+		"query": "No puedo entrar al VPN despues de cambiar mi MFA.",
+		"category": "technology"
+	},
+	{
+		"query": "Mi laptop corporativa se queda congelada al abrir el ERP.",
+		"category": "technology"
+	},
+	{
+		"query": "Cual es la politica de vacaciones para empleados nuevos?",
+		"category": "hr"
+	},
+	{
+		"query": "Cuando se deposita la nomina de este mes?",
+		"category": "hr"
+	},
+	{
+		"query": "Tengo un error 403 en el portal de facturacion.",
+		"category": "technology"
+	},
+	{
+		"query": "No me llego el pago de horas extra y ademas no puedo descargar mi recibo.",
+		"category": "hr"
+	},
+	{
+		"query": "El proveedor dice que la orden esta aprobada, pero no aparece el pago.",
+		"category": "finance"
+	},
+	{
+		"query": "Se bloqueo mi usuario de correo y no puedo restablecer la clave.",
+		"category": "technology"
+	},
+	{
+		"query": "Quiero saber cuantas vacaciones acumuladas tengo y como pedirlas.",
+		"category": "hr"
+	},
+	{
+		"query": "Necesito actualizar mis datos bancarios para el pago de salario.",
+		"category": "hr"
+	},
+	{
+		"query": "No puedo abrir el archivo de presupuesto Q2 en el sistema contable.",
+		"category": "technology"
+	},
+	{
+		"query": "Cual es el procedimiento para emitir una nota de credito?",
+		"category": "finance"
+	},
+	{
+		"query": "Tengo una queja sobre el ambiente laboral en mi equipo.",
+		"category": "hr"
+	}
+]

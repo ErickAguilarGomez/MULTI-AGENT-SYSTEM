@@ -1,0 +1,4 @@
+Manual de Operaciones de Finanzas
+Departamento: FINANCE
+Temas: facturas, condiciones de pago, reembolsos, tratamiento impositivo, notas de credito y disputas de cobro.
+Escalamiento: disputas de alto monto y excepciones requieren aprobacion del responsable de finanzas.
